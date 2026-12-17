@@ -8,9 +8,7 @@
       "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.
-linkedin.
-com",
+        "server_name": "px.ads.linkedin.com",
         "insecure": true
       }
     },
@@ -22,9 +20,7 @@ com",
       "uuid": "6be713cb-d45d-42f1-b7f0-15814c2ececc",
       "tls": {
         "enabled": true,
-        "server_name": "quartz-nook.
-cdn.cachefleet.
-com",
+        "server_name": "quartz-nook.cdn.cachefleet.com",
         "alpn": [
           "h2"
         ]
@@ -43,8 +39,7 @@ com",
       "uuid": "6be713cb-d45d-42f1-b7f0-15814c2ececc",
       "tls": {
         "enabled": true,
-        "server_name": "quartz-nook.
-cdn.cachefleet.com"
+        "server_name": "quartz-nook.cdn.cachefleet.com"
       },
       "transport": {
         "type": "grpc",
@@ -53,30 +48,26 @@ cdn.cachefleet.com"
       "packet_encoding": "xudp"
     },
     {
-      "server": "er8u54dh.df6h451rh.
-xin",
+      "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "tag": "🇹🇼台湾TW003 4.84MB/s危险 TG@jcnode",
       "type": "anytls",
       "password": "2902c46c8493",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.linkedin.
-com",
+        "server_name": "px.ads.linkedin.com",
         "insecure": true
       }
     },
     {
-      "server": "mfjh645drfj1dr6j5.df6h451rh.
-xin",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
       "tag": "🇹🇼台湾TW004 4.33MB/s纯净 TG@jcnode",
       "type": "anytls",
       "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.linkedin.
-com",
+        "server_name": "px.ads.linkedin.com",
         "insecure": true
       }
     },
@@ -88,9 +79,7 @@ com",
       "uuid": "34d9b8a7-cb23-4f56-840f-c84f908ddaa9",
       "tls": {
         "enabled": true,
-        "server_name": "alder-fen.
-cdn.cachefleet.
-com"
+        "server_name": "alder-fen.cdn.cachefleet.com"
       },
       "transport": {
         "type": "grpc",
@@ -106,9 +95,7 @@ com"
       "uuid": "d9e8e41c-5db6-4854-b02f-84129f7d566c",
       "tls": {
         "enabled": true,
-        "server_name": "thistle-reach.
-cdn.cachefleet.
-com"
+        "server_name": "thistle-reach.cdn.cachefleet.com"
       },
       "transport": {
         "type": "grpc",
@@ -124,8 +111,7 @@ com"
       "uuid": "fe734d4f-dd4a-46d9-bdc8-ab866d5f3936",
       "tls": {
         "enabled": true,
-        "server_name": "thistle-reach.
-cdn.cachefleet.com"
+        "server_name": "thistle-reach.cdn.cachefleet.com"
       },
       "transport": {
         "type": "grpc",
@@ -134,16 +120,14 @@ cdn.cachefleet.com"
       "packet_encoding": "xudp"
     },
     {
-      "server": "h1.woyaosongwaimai.
-top",
+      "server": "h1.woyaosongwaimai.top",
       "server_port": 55004,
       "tag": "🇯🇵日本JP001 3.64MB/s纯净 TG@jcnode",
       "type": "anytls",
       "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
       "tls": {
         "enabled": true,
-        "server_name": "atljp1.jueduibupao.
-top",
+        "server_name": "atljp1.jueduibupao.top",
         "insecure": true
       }
     },
@@ -155,9 +139,7 @@ top",
       "uuid": "34d9b8a7-cb23-4f56-840f-c84f908ddaa9",
       "tls": {
         "enabled": true,
-        "server_name": "alder-fen.
-cdn.cachefleet.
-com"
+        "server_name": "alder-fen.cdn.cachefleet.com"
       },
       "transport": {
         "type": "grpc",
@@ -173,8 +155,7 @@ com"
       "uuid": "25b55b5a-e100-4b46-a77d-7ce4af6fb721",
       "tls": {
         "enabled": true,
-        "server_name": "alder-fen.
-cdn.cachefleet.com"
+        "server_name": "alder-fen.cdn.cachefleet.com"
       },
       "transport": {
         "type": "grpc",
@@ -183,30 +164,26 @@ cdn.cachefleet.com"
       "packet_encoding": "xudp"
     },
     {
-      "server": "er8u54dh.df6h451rh.
-xin",
+      "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "tag": "🇹🇼台湾TW005 3.3MB/s危险 TG@jcnode",
       "type": "anytls",
       "password": "2902c46c8493",
       "tls": {
         "enabled": true,
-        "server_name": "er8u54dh.df6h451rh.
-xin",
+        "server_name": "er8u54dh.df6h451rh.xin",
         "insecure": true
       }
     },
     {
-      "server": "h1.woyaosongwaimai.
-top",
+      "server": "h1.woyaosongwaimai.top",
       "server_port": 55009,
       "tag": "🇩🇪德国DE001 3.2MB/s中性 TG@jcnode",
       "type": "anytls",
       "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
       "tls": {
         "enabled": true,
-        "server_name": "atlde.jueduibupao.
-top"
+        "server_name": "atlde.jueduibupao.top"
       }
     },
     {
@@ -217,9 +194,7 @@ top"
       "uuid": "d2ef6158-cbfc-4821-aac7-c162b536077a",
       "tls": {
         "enabled": true,
-        "server_name": "alder-fen.
-cdn.cachefleet.
-com"
+        "server_name": "alder-fen.cdn.cachefleet.com"
       },
       "transport": {
         "type": "grpc",
@@ -235,9 +210,7 @@ com"
       "uuid": "34d9b8a7-cb23-4f56-840f-c84f908ddaa9",
       "tls": {
         "enabled": true,
-        "server_name": "alder-fen.
-cdn.cachefleet.
-com",
+        "server_name": "alder-fen.cdn.cachefleet.com",
         "insecure": false
       },
       "transport": {
@@ -312,9 +285,7 @@ com",
       }
     },
     {
-      "server": "twmoon1-cdn-route.
-couldflare-cdn.
-com",
+      "server": "twmoon1-cdn-route.couldflare-cdn.com",
       "server_port": 1443,
       "tag": "🇹🇼台湾TW007 2.07MB/s纯净 TG@jcnode",
       "type": "http",
@@ -322,8 +293,7 @@ com",
       "password": "exaxgqkKkd0TAMrCxeonWg==",
       "tls": {
         "enabled": true,
-        "server_name": "twmoon1-cdn-route.
-couldflare-cdn.com",
+        "server_name": "twmoon1-cdn-route.couldflare-cdn.com",
         "insecure": true
       }
     },
@@ -334,12 +304,10 @@ couldflare-cdn.com",
       "type": "hysteria",
       "up_mbps": 11,
       "down_mbps": 55,
-      "auth_str": "dongtaiwang.
-com",
+      "auth_str": "dongtaiwang.com",
       "tls": {
         "enabled": true,
-        "server_name": "bing.
-com",
+        "server_name": "bing.com",
         "insecure": true,
         "alpn": [
           "h3"
@@ -403,8 +371,7 @@ com",
       "type": "hysteria",
       "up_mbps": 11,
       "down_mbps": 55,
-      "auth_str": "dongtaiwang.
-com",
+      "auth_str": "dongtaiwang.com",
       "tls": {
         "enabled": true,
         "server_name": "38.6.222.131",
@@ -432,8 +399,7 @@ com",
       "type": "hysteria",
       "up_mbps": 10,
       "down_mbps": 50,
-      "auth_str": "dongtaiwang.
-com",
+      "auth_str": "dongtaiwang.com",
       "tls": {
         "enabled": true,
         "server_name": "62.210.70.191",
@@ -476,8 +442,7 @@ com",
       "type": "hysteria",
       "up_mbps": 11,
       "down_mbps": 55,
-      "auth_str": "dongtaiwang.
-com",
+      "auth_str": "dongtaiwang.com",
       "tls": {
         "enabled": true,
         "server_name": "38.6.222.132",
@@ -529,12 +494,10 @@ com",
       "type": "hysteria",
       "up_mbps": 11,
       "down_mbps": 55,
-      "auth_str": "dongtaiwang.
-com",
+      "auth_str": "dongtaiwang.com",
       "tls": {
         "enabled": true,
-        "server_name": "bing.
-com",
+        "server_name": "bing.com",
         "insecure": true,
         "alpn": [
           "h3"
@@ -747,9 +710,7 @@ com",
       }
     },
     {
-      "server": "16rgr.
-bblog-sbed.stagbleenodecc.
-com",
+      "server": "16rgr.bblog-sbed.stagbleenodecc.com",
       "server_port": 443,
       "tag": "🇸🇬新加坡SG002 1.85MB/s中性 TG@jcnode",
       "type": "vless",
@@ -757,8 +718,7 @@ com",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "jssg1.xmsalgirn.
-com",
+        "server_name": "jssg1.xmsalgirn.com",
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
@@ -841,8 +801,7 @@ com",
       }
     },
     {
-      "server": "nl-pool-rw-04.
-hpdata.click",
+      "server": "nl-pool-rw-04.hpdata.click",
       "server_port": 443,
       "tag": "🇬🇧英国GB001 1.84MB/s危险 TG@jcnode",
       "type": "vless",
@@ -850,8 +809,7 @@ hpdata.click",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "wargaming.
-net",
+        "server_name": "wargaming.net",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -990,12 +948,10 @@ net",
       "type": "hysteria",
       "up_mbps": 11,
       "down_mbps": 55,
-      "auth_str": "github.
-com/Alvin9999-newpac/fanqiang",
+      "auth_str": "github.com/Alvin9999-newpac/fanqiang",
       "tls": {
         "enabled": true,
-        "server_name": "bing.
-com",
+        "server_name": "bing.com",
         "insecure": true,
         "alpn": [
           "h3"
@@ -1157,8 +1113,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -1198,8 +1153,7 @@ com",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "wargaming.
-net",
+        "server_name": "wargaming.net",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -1305,8 +1259,7 @@ net",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -1328,8 +1281,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -1389,8 +1341,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -1518,8 +1469,7 @@ com",
       }
     },
     {
-      "server": "fr007.
-freeconnect.link",
+      "server": "fr007.freeconnect.link",
       "server_port": 9251,
       "tag": "🇫🇷法国FR005 1.76MB/s危险 TG@jcnode",
       "type": "http",
@@ -1527,8 +1477,7 @@ freeconnect.link",
       "password": "freeuser1",
       "tls": {
         "enabled": true,
-        "server_name": "fr007.freeconnect.
-link"
+        "server_name": "fr007.freeconnect.link"
       }
     },
     {
@@ -1599,8 +1548,7 @@ link"
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -1611,8 +1559,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -1674,8 +1621,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -1865,9 +1811,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.
-apache-iv.
-com",
+        "server_name": "482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com",
         "insecure": true
       }
     },
@@ -1951,8 +1895,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -2095,8 +2038,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -2107,8 +2049,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -2403,8 +2344,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -2464,8 +2404,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -2523,8 +2462,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -2584,8 +2522,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -2654,8 +2591,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -2681,8 +2617,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -2710,8 +2645,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -2726,8 +2660,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -2742,8 +2675,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -2757,8 +2689,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -2769,8 +2700,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -2806,8 +2736,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -2881,8 +2810,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -3228,8 +3156,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -3353,8 +3280,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -3377,8 +3303,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -3417,8 +3342,7 @@ com",
       }
     },
     {
-      "server": "fr012.
-freeconnect.link",
+      "server": "fr012.freeconnect.link",
       "server_port": 9251,
       "tag": "🇫🇷法国FR011 1.63MB/s中性 TG@jcnode",
       "type": "http",
@@ -3426,8 +3350,7 @@ freeconnect.link",
       "password": "freeuser1",
       "tls": {
         "enabled": true,
-        "server_name": "fr012.freeconnect.
-link"
+        "server_name": "fr012.freeconnect.link"
       }
     },
     {
@@ -3524,8 +3447,7 @@ link"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -3540,8 +3462,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -3589,8 +3510,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -3761,8 +3681,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -3776,8 +3695,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -3848,8 +3766,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -3875,8 +3792,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -3984,8 +3900,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -4009,8 +3924,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -4024,8 +3938,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -4200,8 +4113,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -4216,8 +4128,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -4265,8 +4176,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -4403,8 +4313,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -4432,8 +4341,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -4447,8 +4355,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -4484,8 +4391,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -4510,8 +4416,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -4524,8 +4429,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -4538,8 +4442,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -4553,8 +4456,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -4567,8 +4469,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -4627,8 +4528,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -4675,8 +4575,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -4701,8 +4600,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -4784,8 +4682,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -4800,8 +4697,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -4822,8 +4718,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -4849,8 +4744,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -4862,8 +4756,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -4877,8 +4770,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -4951,8 +4843,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -4991,8 +4882,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5007,8 +4897,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5022,8 +4911,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5037,8 +4925,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -5051,8 +4938,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5139,8 +5025,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5154,8 +5039,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5190,8 +5074,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -5202,8 +5085,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -5214,8 +5096,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -5252,8 +5133,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5264,8 +5144,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -5350,8 +5229,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5366,8 +5244,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5392,8 +5269,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5419,8 +5295,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5458,8 +5333,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5498,8 +5372,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5513,8 +5386,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -5527,8 +5399,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5615,8 +5486,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5644,8 +5514,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5660,8 +5529,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -5701,8 +5569,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5789,8 +5656,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -5814,8 +5680,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -5912,8 +5777,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5941,8 +5805,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -5967,8 +5830,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -5983,8 +5845,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -5997,8 +5858,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -6012,8 +5872,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6026,8 +5885,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -6041,8 +5899,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6055,8 +5912,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6104,8 +5960,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -6191,8 +6046,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6207,8 +6061,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6245,8 +6098,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6259,8 +6111,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6273,8 +6124,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6287,8 +6137,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6301,8 +6150,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6317,8 +6165,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -6340,8 +6187,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -6366,8 +6212,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -6416,8 +6261,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -6431,8 +6275,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6447,8 +6290,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6469,8 +6311,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6488,8 +6329,7 @@ com"
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -6503,8 +6343,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6517,8 +6356,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -6530,9 +6368,7 @@ com",
       "uuid": "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2",
       "tls": {
         "enabled": true,
-        "server_name": "4cbbbbt.
-nl28.hopnode.
-icu",
+        "server_name": "4cbbbbt.nl28.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -6592,8 +6428,7 @@ icu",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -6607,8 +6442,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6657,8 +6491,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6673,8 +6506,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -6688,8 +6520,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6704,8 +6535,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -6719,8 +6549,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -6735,8 +6564,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -6750,8 +6578,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -6822,8 +6649,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6862,8 +6688,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -6888,8 +6713,7 @@ com"
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.
-com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "random"
@@ -6921,8 +6745,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -6982,8 +6805,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -6995,8 +6817,7 @@ com",
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
-        "server_name": "smallyak.
-com",
+        "server_name": "smallyak.com",
         "alpn": [
           "http/1.1"
         ],
@@ -7010,8 +6831,7 @@ com",
         "path": "/api/v2/events",
         "headers": {
           "Host": [
-            "smallyak.
-com"
+            "smallyak.com"
           ]
         }
       },
@@ -7047,8 +6867,7 @@ com"
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
-        "server_name": "smallyak.
-com",
+        "server_name": "smallyak.com",
         "alpn": [
           "http/1.1"
         ],
@@ -7062,8 +6881,7 @@ com",
         "path": "/api/v2/events",
         "headers": {
           "Host": [
-            "smallyak.
-com"
+            "smallyak.com"
           ]
         }
       },
@@ -7091,8 +6909,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -7106,8 +6923,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -7208,9 +7024,7 @@ com",
       "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
       "tls": {
         "enabled": true,
-        "server_name": "05e8cdt.
-us17.tidalnest.
-shop",
+        "server_name": "05e8cdt.us17.tidalnest.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -7260,9 +7074,7 @@ shop",
       }
     },
     {
-      "server": "web.
-ovpplay.
-com",
+      "server": "web.ovpplay.com",
       "server_port": 80,
       "tag": "🇹🇭泰国TH001 1.13MB/s危险 TG@jcnode",
       "type": "vless",
@@ -7272,9 +7084,7 @@ com",
         "path": "/nopro3",
         "headers": {
           "Host": [
-            "d3ciygakk9ewrj.
-cloudfront.
-net"
+            "d3ciygakk9ewrj.cloudfront.net"
           ]
         }
       },
@@ -7287,8 +7097,7 @@ net"
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -7299,8 +7108,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -7314,8 +7122,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -7326,14 +7133,12 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
     {
-      "server": "pl2r-a.hpdata.
-click",
+      "server": "pl2r-a.hpdata.click",
       "server_port": 443,
       "tag": "🇵🇱波兰PL001 1.11MB/s中性 TG@jcnode",
       "type": "vless",
@@ -7341,8 +7146,7 @@ click",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "wargaming.
-net",
+        "server_name": "wargaming.net",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -7375,8 +7179,7 @@ net",
       "type": "hysteria",
       "up_mbps": 11,
       "down_mbps": 55,
-      "auth_str": "github.
-com/Alvin9999-newpac/fanqiang",
+      "auth_str": "github.com/Alvin9999-newpac/fanqiang",
       "tls": {
         "enabled": true,
         "server_name": "198.200.57.142",
@@ -7407,16 +7210,14 @@ com/Alvin9999-newpac/fanqiang",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "server": "05e8cdt.
-us17.tidalnest.shop",
+      "server": "05e8cdt.us17.tidalnest.shop",
       "server_port": 443,
       "tag": "🇺🇸美国US215 1.1MB/s中性 TG@jcnode",
       "type": "vless",
       "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
       "tls": {
         "enabled": true,
-        "server_name": "05e8cdt.us17.tidalnest.
-shop",
+        "server_name": "05e8cdt.us17.tidalnest.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -7437,8 +7238,7 @@ shop",
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
-        "server_name": "smallyak.
-com",
+        "server_name": "smallyak.com",
         "alpn": [
           "http/1.1"
         ],
@@ -7452,8 +7252,7 @@ com",
         "path": "/api/v2/events",
         "headers": {
           "Host": [
-            "smallyak.
-com"
+            "smallyak.com"
           ]
         }
       },
@@ -7467,9 +7266,7 @@ com"
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
         "enabled": true,
-        "server_name": "0592efg.
-us8.h1clayd.
-click",
+        "server_name": "0592efg.us8.h1clayd.click",
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
@@ -7487,9 +7284,7 @@ click",
       "packet_encoding": "xudp"
     },
     {
-      "server": "twmoon1-cdn-route.
-couldflare-cdn.
-com",
+      "server": "twmoon1-cdn-route.couldflare-cdn.com",
       "server_port": 1443,
       "tag": "🇹🇼台湾TW011 1.09MB/s纯净 TG@jcnode",
       "type": "http",
@@ -7497,9 +7292,7 @@ com",
       "password": "exaxgqkKkd0TAMrCxeonWg==",
       "tls": {
         "enabled": true,
-        "server_name": "twmoon1-cdn-route.
-couldflare-cdn.
-com",
+        "server_name": "twmoon1-cdn-route.couldflare-cdn.com",
         "insecure": true
       }
     },
@@ -7541,9 +7334,7 @@ com",
       "uuid": "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2",
       "tls": {
         "enabled": true,
-        "server_name": "4cbbbbt.
-nl28.hopnode.
-icu",
+        "server_name": "4cbbbbt.nl28.hopnode.icu",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -7588,8 +7379,7 @@ icu",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com"
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -7602,8 +7392,7 @@ com"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -7628,8 +7417,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -7651,8 +7439,7 @@ com",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.
-com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -7722,8 +7509,7 @@ com",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "server": "br3-tr.
-freeconnect.link",
+      "server": "br3-tr.freeconnect.link",
       "server_port": 9251,
       "tag": "🇹🇷土耳其TR001 1.03MB/s纯净 TG@jcnode",
       "type": "http",
@@ -7731,8 +7517,7 @@ freeconnect.link",
       "password": "freeuser1",
       "tls": {
         "enabled": true,
-        "server_name": "br3-tr.freeconnect.
-link"
+        "server_name": "br3-tr.freeconnect.link"
       }
     },
     {
@@ -7749,16 +7534,14 @@ link"
       }
     },
     {
-      "server": "er8u54dh.
-df6h451rh.xin",
+      "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "tag": "🇹🇼台湾TW013 1.01MB/s纯净 TG@jcnode",
       "type": "anytls",
       "password": "2902c46c8493",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.linkedin.
-com",
+        "server_name": "px.ads.linkedin.com",
         "insecure": true
       }
     },
@@ -7769,9 +7552,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.
-apache-iv.
-com",
+        "server_name": "76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com",
         "insecure": true
       }
     },
@@ -7784,9 +7565,7 @@ com",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "652fcat.
-de1.safetunn.
-shop",
+        "server_name": "652fcat.de1.safetunn.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -7820,8 +7599,7 @@ shop",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -7833,8 +7611,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -7875,8 +7652,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -7898,8 +7674,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -7911,9 +7686,7 @@ com",
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
         "enabled": true,
-        "server_name": "0592efg.
-us8.h1clayd.
-click",
+        "server_name": "0592efg.us8.h1clayd.click",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -7980,8 +7753,7 @@ click",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -8037,9 +7809,7 @@ com",
       "password": "e4b72b531a2d10900519",
       "tls": {
         "enabled": true,
-        "server_name": "52c40907.
-acsnet.
-co"
+        "server_name": "52c40907.acsnet.co"
       }
     },
     {
@@ -8091,8 +7861,7 @@ co"
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -8117,8 +7886,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -8191,8 +7959,7 @@ com",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -8208,16 +7975,14 @@ com",
       }
     },
     {
-      "server": "5d0319t.
-nl7.h1clayd.click",
+      "server": "5d0319t.nl7.h1clayd.click",
       "server_port": 443,
       "tag": "🇳🇱荷兰NL126 0.84MB/s中性 TG@jcnode",
       "type": "vless",
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
         "enabled": true,
-        "server_name": "5d0319t.nl7.h1clayd.
-click",
+        "server_name": "5d0319t.nl7.h1clayd.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -8239,8 +8004,7 @@ click",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.
-com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "random"
@@ -8261,9 +8025,7 @@ com",
       "uuid": "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2",
       "tls": {
         "enabled": true,
-        "server_name": "4cbbbbt.
-nl28.hopnode.
-icu",
+        "server_name": "4cbbbbt.nl28.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -8286,8 +8048,7 @@ icu",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -8300,9 +8061,7 @@ com",
       "uuid": "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2",
       "tls": {
         "enabled": true,
-        "server_name": "4cbbbbt.
-nl28.hopnode.
-icu",
+        "server_name": "4cbbbbt.nl28.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -8322,8 +8081,7 @@ icu",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
@@ -8350,16 +8108,14 @@ com",
       }
     },
     {
-      "server": "05e8cdt.
-us17.tidalnest.shop",
+      "server": "05e8cdt.us17.tidalnest.shop",
       "server_port": 443,
       "tag": "🇺🇸美国US239 0.79MB/s中性 TG@jcnode",
       "type": "vless",
       "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
       "tls": {
         "enabled": true,
-        "server_name": "05e8cdt.us17.tidalnest.
-shop",
+        "server_name": "05e8cdt.us17.tidalnest.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -8452,22 +8208,19 @@ shop",
       "type": "http",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.
-com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
     {
-      "server": "er8u54dh.df6h451rh.
-xin",
+      "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "tag": "🇹🇼台湾TW014 0.71MB/s纯净 TG@jcnode",
       "type": "anytls",
       "password": "2902c46c8493",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.linkedin.
-com",
+        "server_name": "px.ads.linkedin.com",
         "insecure": true,
         "utls": {
           "enabled": true,
@@ -8485,8 +8238,7 @@ com",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.
-com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       },
       "packet_encoding": "xudp"
@@ -8554,8 +8306,7 @@ com",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "wargaming.
-net",
+        "server_name": "wargaming.net",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
